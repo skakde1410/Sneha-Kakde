@@ -1150,51 +1150,15 @@ export const figmaProjectsData = {
 export const testimonials = [
   {
     id: "vidarbha-lokpravaha-branding",
-    quote: "Sneha, the branding you’ve created for Vidarbha Lokpravaha is truly outstanding! From the elegant logo to the desktop display, website, and mobile app, you’ve given our brand a modern and premium identity. Your creativity, dedication, and attention to detail are truly appreciated. Thank you for bringing our vision to life. It’s a pleasure working with you!",
+    quote: "Sneha, the branding you’ve created for Vidarbha Lokpravaha is truly outstanding! From the elegant logo to the desktop display, website, and mobile app, you’ve given our brand a modern and premium identity. Your creativity, dedication, and attention to detail are truly appreciated. Thank you for bringing our vision to life. It’s a pleasure working with you! Keep up the great work, Sneha!",
     highlight: "given our brand a modern and premium identity",
     author: "Ashish Derkar",
     role: "District President, All India Sarpanch Parishad",
-    subRole: "Deputy Sarpanch (Smart Village Bibee) • Taluka Representative, Daily Lokmat",
+    subRole: "Deputy Sarpanch, District Smart Village, Bibee • Taluka Representative, Daily Lokmat",
     project: "Vidarbha Lokpravaha",
     projectCategory: "Brand Identity, Web & App",
     tagColor: "#E6004C",
     initials: "AD",
-    rating: 5
-  },
-  {
-    id: "adyam-branding",
-    quote: "Sneha beautifully captured the authentic Maharashtrian soul of our brand. The 'Old is Gold' philosophy, our cheerful milkman mascot, and the packaging architecture she created gave Adyam an unmistakable identity across the state.",
-    highlight: "beautifully captured the authentic Maharashtrian soul of our brand",
-    author: "Pravin Kakde",
-    role: "Managing Director, Swapnapurti Food Pvt. Ltd.",
-    project: "Adyam Brand Identity",
-    projectCategory: "Branding & Packaging",
-    tagColor: "#F59E0B",
-    initials: "PK",
-    rating: 5
-  },
-  {
-    id: "sway-product-design",
-    quote: "Sneha approaches design challenges with profound empathy and rare versatility. In SWAY, her ability to translate complex human emotions and routines into intuitive physical interactions demonstrated the mindset of a truly mature multidisciplinary designer.",
-    highlight: "translate complex human emotions into intuitive physical interactions",
-    author: "Design Mentor & Jury",
-    role: "Department of Design, IIT Guwahati",
-    project: "SWAY — Different Rhythm. One Home.",
-    projectCategory: "Hybrid Product Design",
-    tagColor: "#8A2BE2",
-    initials: "DG",
-    rating: 5
-  },
-  {
-    id: "lokdarpan-editorial",
-    quote: "Sneha's craft in typography, regional storytelling, and editorial layout is top-tier. Whether sketching expressive gestures or architecting digital publication flows, she brings boundless curiosity and meticulous detail to every frame.",
-    highlight: "boundless curiosity and meticulous detail to every frame",
-    author: "Creative Jury & Collaborator",
-    role: "Kyoorius Young Blood Awards 2023-24",
-    project: "Vidarbha Lokdarpan",
-    projectCategory: "Editorial & UX Design",
-    tagColor: "#0066FF",
-    initials: "KY",
     rating: 5
   }
 ];

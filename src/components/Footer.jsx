@@ -127,6 +127,14 @@ export default function Footer({ onOpenContact, onNavigate }) {
                 </li>
                 <li>
                   <button
+                    onClick={() => handleNavClick('testimonials')}
+                    className="text-xs sm:text-sm text-neutral-300 hover:text-brand-pink transition-colors cursor-pointer text-left py-0.5"
+                  >
+                    Testimonial
+                  </button>
+                </li>
+                <li>
+                  <button
                     onClick={onOpenContact}
                     className="text-xs sm:text-sm text-neutral-300 hover:text-brand-pink transition-colors text-left cursor-pointer py-0.5"
                   >
