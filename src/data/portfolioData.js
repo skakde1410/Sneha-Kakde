@@ -1159,6 +1159,7 @@ export const testimonials = [
     projectCategory: "Brand Identity, Web & App",
     tagColor: "#E6004C",
     initials: "AD",
+    avatar: "/assets/ashish_derkar.jpg",
     rating: 5
   }
 ];

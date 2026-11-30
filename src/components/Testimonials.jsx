@@ -71,13 +71,23 @@ export default function Testimonials() {
           {/* Author & Project Meta */}
           <div className="pt-6 sm:pt-8 border-t border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex items-center gap-4">
-              {/* Initials Avatar Badge */}
-              <div 
-                className="w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center font-archivo font-extrabold text-base sm:text-lg text-white shadow-xs flex-shrink-0"
-                style={{ backgroundColor: item.tagColor || '#E6004C' }}
-              >
-                {item.initials}
-              </div>
+              {/* Author Photo or Initials Avatar */}
+              {item.avatar ? (
+                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden ring-2 ring-brand-pink/30 shadow-md flex-shrink-0 bg-gray-100">
+                  <img
+                    src={item.avatar}
+                    alt={item.author}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              ) : (
+                <div 
+                  className="w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center font-archivo font-extrabold text-base sm:text-lg text-white shadow-xs flex-shrink-0"
+                  style={{ backgroundColor: item.tagColor || '#E6004C' }}
+                >
+                  {item.initials}
+                </div>
+              )}
 
               {/* Name and Designation */}
               <div className="space-y-0.5">
