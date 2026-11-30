@@ -1149,6 +1149,19 @@ export const figmaProjectsData = {
 
 export const testimonials = [
   {
+    id: "vidarbha-lokpravaha-branding",
+    quote: "Sneha, the branding you’ve created for Vidarbha Lokpravaha is truly outstanding! From the elegant logo to the desktop display, website, and mobile app, you’ve given our brand a modern and premium identity. Your creativity, dedication, and attention to detail are truly appreciated. Thank you for bringing our vision to life. It’s a pleasure working with you!",
+    highlight: "given our brand a modern and premium identity",
+    author: "Ashish Derkar",
+    role: "District President, All India Sarpanch Parishad",
+    subRole: "Deputy Sarpanch (Smart Village Bibee) • Taluka Representative, Daily Lokmat",
+    project: "Vidarbha Lokpravaha",
+    projectCategory: "Brand Identity, Web & App",
+    tagColor: "#E6004C",
+    initials: "AD",
+    rating: 5
+  },
+  {
     id: "adyam-branding",
     quote: "Sneha beautifully captured the authentic Maharashtrian soul of our brand. The 'Old is Gold' philosophy, our cheerful milkman mascot, and the packaging architecture she created gave Adyam an unmistakable identity across the state.",
     highlight: "beautifully captured the authentic Maharashtrian soul of our brand",
@@ -1156,7 +1169,7 @@ export const testimonials = [
     role: "Managing Director, Swapnapurti Food Pvt. Ltd.",
     project: "Adyam Brand Identity",
     projectCategory: "Branding & Packaging",
-    tagColor: "#E6004C",
+    tagColor: "#F59E0B",
     initials: "PK",
     rating: 5
   },
@@ -1182,18 +1195,6 @@ export const testimonials = [
     projectCategory: "Editorial & UX Design",
     tagColor: "#0066FF",
     initials: "KY",
-    rating: 5
-  },
-  {
-    id: "visual-journal-art",
-    quote: "Her illustrations are full of life, rhythm, and warmth. Sneha has that rare artistic gift of turning fleeting everyday observations into striking visual narratives that connect deeply with people across digital and print mediums.",
-    highlight: "turning fleeting everyday observations into striking visual narratives",
-    author: "Creative Director",
-    role: "Visual Communications Studio",
-    project: "Visual Journal & Illustrations",
-    projectCategory: "Visual Storytelling",
-    tagColor: "#F59E0B",
-    initials: "VC",
     rating: 5
   }
 ];

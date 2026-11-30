@@ -133,9 +133,14 @@ export default function Testimonials() {
                     <h3 className="text-sm sm:text-base font-extrabold text-brand-dark tracking-tight leading-snug">
                       {item.author}
                     </h3>
-                    <p className="text-xs sm:text-sm text-gray-500 font-medium">
+                    <p className="text-xs sm:text-sm text-gray-600 font-semibold leading-tight">
                       {item.role}
                     </p>
+                    {item.subRole && (
+                      <p className="text-[11px] sm:text-xs text-gray-400 font-normal mt-0.5 leading-snug">
+                        {item.subRole}
+                      </p>
+                    )}
                   </div>
                 </div>
 
