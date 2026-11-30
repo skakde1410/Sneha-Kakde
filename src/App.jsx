@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Projects from './components/Projects';
 import About from './components/About';
+import Testimonials from './components/Testimonials';
 import Footer from './components/Footer';
 import ArchivePage from './pages/ArchivePage';
 import NotFoundPage from './pages/NotFoundPage';
@@ -17,7 +18,7 @@ const getViewFromHash = () => {
   if (hash === '#archive') return 'archive';
   if (hash === '#product-design') return 'product-design';
   if (hash === '#404') return '404';
-  if (!hash || hash === '#' || hash === '#home' || hash.startsWith('#about') || hash.startsWith('#work') || hash.startsWith('#interests') || hash.startsWith('#studio') || hash.startsWith('#unfiltered') || hash.startsWith('#contact') || hash.startsWith('#hero') || hash.startsWith('#craft') || hash.startsWith('#projects')) {
+  if (!hash || hash === '#' || hash === '#home' || hash.startsWith('#about') || hash.startsWith('#work') || hash.startsWith('#interests') || hash.startsWith('#studio') || hash.startsWith('#unfiltered') || hash.startsWith('#testimonials') || hash.startsWith('#contact') || hash.startsWith('#hero') || hash.startsWith('#craft') || hash.startsWith('#projects')) {
     return 'home';
   }
   return '404';
@@ -89,6 +90,8 @@ export default function App() {
             <About 
               onSelectCraft={(craft) => setSelectedCraft(craft)} 
             />
+
+            <Testimonials />
           </>
         )}
         {currentView === 'product-design' && (

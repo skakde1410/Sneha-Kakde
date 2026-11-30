@@ -1146,3 +1146,54 @@ export const figmaProjectsData = {
     }
   ]
 };
+
+export const testimonials = [
+  {
+    id: "adyam-branding",
+    quote: "Sneha beautifully captured the authentic Maharashtrian soul of our brand. The 'Old is Gold' philosophy, our cheerful milkman mascot, and the packaging architecture she created gave Adyam an unmistakable identity across the state.",
+    highlight: "beautifully captured the authentic Maharashtrian soul of our brand",
+    author: "Pravin Kakde",
+    role: "Managing Director, Swapnapurti Food Pvt. Ltd.",
+    project: "Adyam Brand Identity",
+    projectCategory: "Branding & Packaging",
+    tagColor: "#E6004C",
+    initials: "PK",
+    rating: 5
+  },
+  {
+    id: "sway-product-design",
+    quote: "Sneha approaches design challenges with profound empathy and rare versatility. In SWAY, her ability to translate complex human emotions and routines into intuitive physical interactions demonstrated the mindset of a truly mature multidisciplinary designer.",
+    highlight: "translate complex human emotions into intuitive physical interactions",
+    author: "Design Mentor & Jury",
+    role: "Department of Design, IIT Guwahati",
+    project: "SWAY — Different Rhythm. One Home.",
+    projectCategory: "Hybrid Product Design",
+    tagColor: "#8A2BE2",
+    initials: "DG",
+    rating: 5
+  },
+  {
+    id: "lokdarpan-editorial",
+    quote: "Sneha's craft in typography, regional storytelling, and editorial layout is top-tier. Whether sketching expressive gestures or architecting digital publication flows, she brings boundless curiosity and meticulous detail to every frame.",
+    highlight: "boundless curiosity and meticulous detail to every frame",
+    author: "Creative Jury & Collaborator",
+    role: "Kyoorius Young Blood Awards 2023-24",
+    project: "Vidarbha Lokdarpan",
+    projectCategory: "Editorial & UX Design",
+    tagColor: "#0066FF",
+    initials: "KY",
+    rating: 5
+  },
+  {
+    id: "visual-journal-art",
+    quote: "Her illustrations are full of life, rhythm, and warmth. Sneha has that rare artistic gift of turning fleeting everyday observations into striking visual narratives that connect deeply with people across digital and print mediums.",
+    highlight: "turning fleeting everyday observations into striking visual narratives",
+    author: "Creative Director",
+    role: "Visual Communications Studio",
+    project: "Visual Journal & Illustrations",
+    projectCategory: "Visual Storytelling",
+    tagColor: "#F59E0B",
+    initials: "VC",
+    rating: 5
+  }
+];

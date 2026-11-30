@@ -30,6 +30,7 @@ export default function Navbar({ currentView, onNavigate, onOpenContact }) {
     { name: 'About', href: '#about' },
     { name: 'Work', href: '#work' },
     { name: 'Studio', href: '#studio' },
+    { name: 'Testimonials', href: '#testimonials' },
     { name: 'Contact', href: '#contact' },
   ];
 
