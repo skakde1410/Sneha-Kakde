@@ -3,6 +3,7 @@ import React from 'react';
 export const DISCIPLINES = [
   { label: 'UI/UX', color: '#0066FF' },
   { label: 'PRODUCT DESIGN', color: '#8A2BE2' },
+  { label: 'USABILITY ENGINEERING', color: '#0EA5E9' },
   { label: 'VISUAL DESIGN', color: '#E6004C' },
   { label: 'BRANDING', color: '#F43F5E' },
   { label: 'TYPOGRAPHY & LAYOUT', color: '#6366F1' },
