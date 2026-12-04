@@ -1161,5 +1161,19 @@ export const testimonials = [
     initials: "AD",
     avatar: "/assets/ashish_derkar.jpg",
     rating: 5
+  },
+  {
+    id: "shritej-foundation-green-gadchandur",
+    quote: "Sneha Kakde is a hardworking and kind-hearted member of Shritej Foundation. Coming from a poor family and reaching IIT without any support is truly praiseworthy. Studying M.Des. at IIT Guwahati, she brings great care and energy to our team and our Green Gadchandur work. She has also designed the logos for Shritej Foundation and Green Gadchandur, and they are awesome. She is always polite, helpful, and ready to support others, making everyone around her feel welcome. We are proud of her work and wish her all the best for her future.",
+    highlight: "designed the logos for Shritej Foundation and Green Gadchandur, and they are awesome",
+    author: "Mr. Nilesh Tajne",
+    role: "CEO, Swapnapurti Food Products Pvt. Ltd.",
+    subRole: "President (नगराध्यक्ष), Gadchandur Municipal Council • Founder President, Shritej Pratisthan, Gadchandur",
+    project: "Shritej Foundation & Green Gadchandur",
+    projectCategory: "Logo & Brand Identity",
+    tagColor: "#16A34A",
+    initials: "NT",
+    avatar: "/assets/nilesh_tajne.jpg",
+    rating: 5
   }
 ];
