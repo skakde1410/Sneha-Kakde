@@ -118,7 +118,7 @@ export default function Hero({ onOpenContact }) {
 
             {/* Multidisciplinary Designer Subtitle */}
             <p className="text-lg sm:text-xl lg:text-2xl text-gray-700 font-semibold tracking-tight leading-snug max-w-xl mb-6 sm:mb-8">
-              a multidisciplinary designer based in Maharashtra
+              a multidisciplinary designer based in Maharashtra, India
             </p>
 
             {/* CTA Row: Curriculum Vitae & Looping Discipline Tab */}
